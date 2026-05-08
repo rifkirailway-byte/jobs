@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rifki Studio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Inter',sans-serif;
+    }
+
+    body{
+      background:#0b1220;
+      color:#fff;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    /* NAV */
+    nav{
+      position:fixed;
+      top:0;
+      width:100%;
+      padding:18px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(10,15,25,0.75);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    .logo{
+      font-weight:800;
+      color:#22c55e;
+      font-size:20px;
+      letter-spacing:1px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:20px;
+      font-size:14px;
+    }
+
+    .nav-links a:hover{
+      color:#22c55e;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:120px 8%;
+
+      background:
+      radial-gradient(circle at top, rgba(34,197,94,0.18), transparent 60%),
+      #0b1220;
+    }
+
+    .hero h1{
+      font-size:64px;
+      font-weight:800;
+    }
+
+    .hero span{
+      color:#22c55e;
+    }
+
+    .hero p{
+      margin-top:20px;
+      color:#b5b5b5;
+      font-size:18px;
+    }
+
+    .btn{
+      margin-top:30px;
+      display:inline-block;
+      background:#22c55e;
+      color:#0b1220;
+      padding:14px 28px;
+      border-radius:10px;
+      font-weight:800;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+      background:#16a34a;
+    }
+
+    section{
+      padding:100px 8%;
+    }
+
+    .title{
+      text-align:center;
+      font-size:36px;
+      margin-bottom:50px;
+    }
+
+    .title span{
+      color:#22c55e;
+    }
+
+    /* SERVICES */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#111a2e;
+      padding:25px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,0.05);
+      transition:.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border-color:#22c55e;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#22c55e;
+    }
+
+    .card p{
+      color:#aaa;
+      font-size:14px;
+      line-height:1.5;
+    }
+
+    /* PORTFOLIO */
+    .portfolio{
+      background:#0a1020;
+    }
+
+    .portfolio-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:15px;
+    }
+
+    .port-item{
+      position:relative;
+      height:200px;
+      border-radius:14px;
+      overflow:hidden;
+      cursor:pointer;
+    }
+
+    .port-item img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      position:absolute;
+      top:0;
+      left:0;
+      filter:brightness(0.55);
+      transition:0.4s;
+    }
+
+    .port-item:hover img{
+      transform:scale(1.1);
+      filter:brightness(0.75);
+    }
+
+    .port-item p{
+      position:relative;
+      z-index:2;
+      color:white;
+      font-weight:700;
+      padding:15px;
+      font-size:14px;
+    }
+
+    /* CONTACT */
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      color:#aaa;
+      margin:8px 0;
+    }
+
+    /* FOOTER */
+    footer{
+      padding:40px;
+      text-align:center;
+      color:#666;
+      font-size:13px;
+    }
+
+    /* WA FLOAT */
+    .wa{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#22c55e;
+      color:#0b1220;
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:26px;
+      font-weight:bold;
+      box-shadow:0 10px 20px rgba(0,0,0,0.3);
+      z-index:999;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      .hero h1{
+        font-size:40px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">RIFKI STUDIO</div>
+
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1>Rifki <span>Studio</span></h1>
+      <p>Website • Design • Photography • Laptop Service</p>
+
+      <a class="btn" href="https://wa.me/6285861143525" target="_blank">
+        Hire Me
+      </a>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="title">My <span>Services</span></div>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Website Development</h3>
+        <p>Landing page, company profile, UMKM website modern & responsive.</p>
+      </div>
+
+      <div class="card">
+        <h3>Graphic Design</h3>
+        <p>Poster, feed Instagram, branding UMKM & konten digital.</p>
+      </div>
+
+      <div class="card">
+        <h3>Photography</h3>
+        <p>Foto produk, event, dan personal branding profesional.</p>
+      </div>
+
+      <div class="card">
+        <h3>Laptop Service</h3>
+        <p>Install ulang, upgrade, cleaning, dan perbaikan software.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="title">My <span>Work</span></div>
+
+    <div class="portfolio-grid">
+
+      <div class="port-item">
+        <img src="https://images.unsplash.com/photo-1520975954732-35dd222996b4?q=80&w=1200&auto=format&fit=crop">
+        <p>Website Project</p>
+      </div>
+
+      <div class="port-item">
+        <img src="https://images.unsplash.com/photo-1522204523234-8729aa6e3d5f?q=80&w=1200&auto=format&fit=crop">
+        <p>Poster Design</p>
+      </div>
+
+      <div class="port-item">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200&auto=format&fit=crop">
+        <p>Photography</p>
+      </div>
+
+      <div class="port-item">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200&auto=format&fit=crop">
+        <p>UI Design</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="title">Contact <span>Me</span></div>
+
+    <p>📍 Garut, Indonesia</p>
+    <p>📞 085861143525</p>
+    <p>📧 rifkisaputra31508@gmail.com</p>
+    <p>📸 IG & TikTok: rifkisaputra315</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Rifki Studio — Creative Digital Services
+  </footer>
+
+  <!-- WA FLOAT -->
+  <a class="wa" href="https://wa.me/6285861143525" target="_blank">
+    WA
+  </a>
+
+</body>
+</html>
